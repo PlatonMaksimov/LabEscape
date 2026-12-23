@@ -1,0 +1,14 @@
+name: LabEscape
+about: Пошаговая пиксельная JavaFX-игра: процедурные уровни, роботы, база и пять секторная экспедиция.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Проверьте версию JDK/Windows, прочитайте [README](../README.md) и приложите минимальные шаги воспроизведения ошибки.
+  - type: textarea
+    id: details
+    attributes:
+      label: Что произошло?
+    validations:
+      required: true
